@@ -12,7 +12,7 @@ public class SecondHighest {
 		
 		//list.stream().sorted(Comparator.reverseOrder()).forEach(System.out::println); //this is descending order
 		
-		list.stream().distinct().sorted(Comparator.reverseOrder()).forEach(System.out::println);//remove the duplicate
+		//list.stream().distinct().sorted(Comparator.reverseOrder()).forEach(System.out::println);//remove the duplicate
 		
 
     }
